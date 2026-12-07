@@ -1,239 +1,383 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Francisco Rodríguez Quiñónez — Diseñador Gráfico y Editor de Video</title>
-  <meta name="description" content="Portafolio de Francisco Rodríguez Quiñónez: branding, diseño publicitario, fotografía y edición de video para marcas y creadores de contenido. Ciudad Obregón, Sonora.">
-  <meta property="og:title" content="Francisco Rodríguez Quiñónez — Portafolio">
-  <meta property="og:description" content="Branding · Producción audiovisual · Edición de video para creadores de contenido">
-  <meta property="og:image" content="assets/og.jpg">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francisco Rodríguez — Diseñador gráfico y editor de video · Portafolio</title>
+<meta name="description" content="Portafolio de Francisco Rodríguez Quiñónez: branding, fotografía deportiva y comercial, edición de video vertical para creadores y producción audiovisual. Ciudad Obregón, Sonora.">
+<link rel="canonical" href="https://pakood.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Francisco Rodríguez — Diseñador gráfico y editor de video · Portafolio">
+<meta property="og:description" content="Portafolio de Francisco Rodríguez Quiñónez: branding, fotografía deportiva y comercial, edición de video vertical para creadores y producción audiovisual. Ciudad Obregón, Sonora.">
+<meta property="og:url" content="https://pakood.github.io/">
+<meta property="og:image" content="https://pakood.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
-<body>
-
+<body class="home">
+<a class="skip" href="#main">Saltar al contenido</a>
 <header class="nav">
-  <a class="logo" href="#inicio">FR<span>.</span></a>
-  <nav>
-    <a href="#video">Video</a>
-    <a href="#armando">Caso IFBB Pro</a>
-    <a href="#proyectos">Proyectos</a>
-    <a href="#sobre-mi">Sobre mí</a>
-    <a href="#contacto" class="btn btn-sm">Contacto</a>
-  </nav>
+  <a class="logo" href="index.html" aria-label="Inicio — Francisco Rodríguez">Francisco Rodríguez<span>.</span></a>
+  <nav aria-label="Principal"><a href="#trabajo">Trabajo</a><a href="#indice">Proyectos</a><a href="#servicios">Servicios</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto" class="nav-cta">Contacto</a></nav>
 </header>
 
-<main>
-  <!-- HERO -->
-  <section id="inicio" class="hero">
-    <div class="hero-text">
-      <p class="kicker">Diseñador Gráfico y Multimedia · Ciudad Obregón, México</p>
-      <h1>Francisco<br>Rodríguez<br><span class="outline">Quiñónez</span></h1>
-      <p class="lead">Branding, diseño publicitario, fotografía y edición de video para marcas y creadores de contenido.</p>
-      <div class="hero-cta">
-        <a href="#proyectos" class="btn">Ver proyectos</a>
-        <a href="#contacto" class="btn btn-ghost">Hablemos</a>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="h-name">
+    <div class="hero-txt">
+      <p class="eyebrow">Diseñador gráfico · Editor de video · Fotógrafo</p>
+      <h1 id="h-name">Francisco<br>Rodríguez</h1>
+      <p class="lead">Diseño identidades, fotografío y edito video corto para marcas, gimnasios y creadores de contenido. Puedo llevar una pieza completa: idea, grabación, diseño, edición y archivo listo para publicar.</p>
+      <div class="cta"><a class="btn" href="#trabajo">Ver trabajo</a><a class="btn ghost" href="#contacto">Contactar</a><a class="btn ghost" href="assets/CV-Francisco-Rodriguez-Quinonez.pdf">CV (PDF)</a></div>
+      <ul class="proof">
+        <li><b>15.3 M</b><span>reproducciones en un clip que edité para YoSoyRick (TikTok)</span></li>
+        <li><b>2023–2026</b><span>encargado del área creativa en la agencia Mercrop</span></li>
+        <li><b>ITSON</b><span>Lic. en Diseño Gráfico, tesis sobre miniaturas de YouTube</span></li>
+      </ul>
+    </div>
+    <figure class="hero-reel">
+      <video id="heroReel" src="assets/video/showreel.mp4" poster="assets/video/showreel.jpg" autoplay muted loop playsinline aria-label="Showreel 2026"></video>
+      <button class="sound" id="soundBtn" type="button" aria-pressed="false">Activar sonido</button>
+      <figcaption>Showreel 2026</figcaption>
+    </figure>
+  </section>
+
+  <section class="clients wrap" aria-label="Marcas y creadores con los que he trabajado">
+    <p class="eyebrow">He trabajado con</p>
+    <ul><li>YoSoyRick</li><li>GOAL GYM</li><li>Armando Félix</li><li>MirreyTV</li><li>Josativi</li><li>Prof Antoine</li><li>MAEX Construcciones</li><li>Agropoint</li><li>AgreenerTech</li><li>Queso y Fuego</li><li>Danny&#x27;s Team</li><li>Matchpoint</li><li>Danitza «Cobrita» Martínez</li><li>The Paradox</li></ul>
+  </section>
+
+  <section id="trabajo" class="wrap sec" aria-labelledby="h-trabajo">
+    <div class="sec-head"><p class="eyebrow">Trabajo seleccionado</p><h2 id="h-trabajo">Casos de estudio</h2></div>
+    <div class="feats">
+    <article class="feat">
+      <a class="feat-img" href="proyectos/yosoyrick.html" tabindex="-1" aria-hidden="true"><img src="assets/img/yosoyrick/01.jpg" alt="" loading="lazy" decoding="async"></a>
+      <div class="feat-txt">
+        <span class="num">01</span>
+        <p class="eyebrow">Edición de video · Contenido para redes</p>
+        <h3><a href="proyectos/yosoyrick.html">Clips verticales para YoSoyRick</a></h3>
+        <p>Convierto directos largos en clips verticales que se sostienen solos: una jugada, un gancho en el primer segundo y subtítulos que se leen sin audio.</p>
+        <dl><div><dt>Cliente</dt><dd>YoSoyRick · creador de contenido de Clash Royale</dd></div><div><dt>Mi rol</dt><dd>Editor de video (freelance)</dd></div></dl>
+        <a class="more" href="proyectos/yosoyrick.html">Ver caso de estudio →</a>
       </div>
-    </div>
-    <div class="hero-reel">
-      <video id="heroReel" src="assets/video/showreel.mp4" poster="assets/video/showreel.jpg" autoplay muted loop playsinline></video>
-      <button class="sound" id="soundBtn" aria-label="Activar sonido">🔇 Sonido</button>
-    </div>
-  </section>
-
-  <!-- MÉTRICAS -->
-  <section class="stats">
-    <div><b>15.3 M</b><span>reproducciones en un clip editado para YoSoyRick (TikTok)</span></div>
-    <div><b>30+</b><span>marcas y proyectos de branding, publicidad y contenido</span></div>
-    <div><b>3 años</b><span>dirigiendo el área creativa de una agencia</span></div>
-    <div><b>~170</b><span>clips al mes editados para streamers</span></div>
-  </section>
-
-  <!-- VIDEO -->
-  <section id="video" class="section">
-    <div class="section-head">
-      <p class="kicker">01 — Video</p>
-      <h2>Edición y producción audiovisual</h2>
-      <p>Highlights y clips verticales para creadores de contenido, videos promocionales para marcas y videoclips musicales.</p>
-    </div>
-    <div class="video-grid" id="videoGrid"></div>
-    <a class="viral" href="https://www.tiktok.com/@yosoyrickclash/video/7579702943834721592" target="_blank" rel="noopener">
-      <div>
-        <p class="kicker">Clip destacado · TikTok @yosoyrickclash</p>
-        <h3>«3 coronas con 1 torre»</h3>
-        <p>15.3 M de reproducciones · 1.1 M de me gusta · 40 mil guardados. Editado para YoSoyRick a partir de su directo.</p>
+    </article>
+    <article class="feat">
+      <a class="feat-img" href="proyectos/armando.html" tabindex="-1" aria-hidden="true"><img src="assets/img/armando/02.jpg" alt="" loading="lazy" decoding="async"></a>
+      <div class="feat-txt">
+        <span class="num">02</span>
+        <p class="eyebrow">Fotografía · Producción audiovisual</p>
+        <h3><a href="proyectos/armando.html">Armando Félix — IFBB Pro</a></h3>
+        <p>Fotografía y video durante su preparación para competir: entrenamiento real, luz de gimnasio y un archivo visual para su imagen de atleta.</p>
+        <dl><div><dt>Cliente</dt><dd>Armando Félix «The Kong» · fisicoculturista profesional</dd></div><div><dt>Mi rol</dt><dd>Camarógrafo y fotógrafo</dd></div></dl>
+        <a class="more" href="proyectos/armando.html">Ver caso de estudio →</a>
       </div>
-      <span class="arrow">Ver en TikTok ↗</span>
-    </a>
-    <p class="note">También edité highlights para MirreyTV y Josativi.</p>
-  </section>
-
-  <!-- CASO DE ESTUDIO: ARMANDO FÉLIX -->
-  <section id="armando" class="case">
-    <div class="case-hero">
-      <div class="case-hero-img"><img src="assets/img/armando/01.jpg" alt="Armando Félix entrenando en el gimnasio" loading="lazy"></div>
-      <div class="case-hero-text">
-        <p class="kicker">02 — Caso de estudio · Fotografía y video deportivo</p>
-        <h2>Armando Félix<br><span class="outline">IFBB Pro</span></h2>
-        <p class="lead">Cobertura fotográfica y audiovisual durante su preparación de competencia: entrenamiento, evolución física y material visual para su imagen como atleta.</p>
-        <dl class="case-meta">
-          <div><dt>Mi rol</dt><dd>Camarógrafo y fotógrafo</dd></div>
-          <div><dt>Entregables</dt><dd>Fotografía editada · Video vertical</dd></div>
-          <div><dt>Periodo</dt><dd><span class="pending">Pendiente de confirmar</span></dd></div>
-          <div><dt>Lugar</dt><dd><span class="pending">Pendiente de confirmar</span></dd></div>
-        </dl>
+    </article>
+    <article class="feat">
+      <a class="feat-img" href="proyectos/goal-gym.html" tabindex="-1" aria-hidden="true"><img src="assets/img/goal-gym/01.jpg" alt="" loading="lazy" decoding="async"></a>
+      <div class="feat-txt">
+        <span class="num">03</span>
+        <p class="eyebrow">Contenido para redes · Producción audiovisual · Fotografía</p>
+        <h3><a href="proyectos/goal-gym.html">GOAL GYM — contenido, fotografía y video</a></h3>
+        <p>Comunicación visual de un gimnasio grande: piezas por área y horario, reels que muestran el espacio y fotografía de entrenamiento con gente real.</p>
+        <dl><div><dt>Cliente</dt><dd>GOAL GYM · gimnasio en Ciudad Obregón</dd></div><div><dt>Mi rol</dt><dd>Diseño, fotografía y producción de video (freelance)</dd></div></dl>
+        <a class="more" href="proyectos/goal-gym.html">Ver caso de estudio →</a>
       </div>
-    </div>
-
-    <div class="case-body">
-      <article class="case-block">
-        <span class="case-n">01</span>
-        <h3>El atleta</h3>
-        <p>Armando Félix, conocido como <b>«The Kong»</b>, es fisicoculturista profesional y modelo fitness, con una marca personal propia (KONG / #Kongnation). Su perfil público enumera estos títulos:</p>
-        <ul class="titles">
-          <li>Campeón Mundial IFBB <em>(España)</em></li>
-          <li>Mr. Universo 2026 <em>(Colombia)</em></li>
-          <li>Mr. México Absoluto 2024 · Pro 2025</li>
-          <li>Campeón Absoluto Mundial Junior</li>
-          <li>Rey del Caribe Absoluto</li>
-        </ul>
-        <p class="source">Información pública tomada de su Instagram <a href="https://www.instagram.com/armandofelix.ifbbpro/" target="_blank" rel="noopener">@armandofelix.ifbbpro</a> (consultado en diciembre de 2026). Son logros deportivos del atleta, no resultados de este trabajo.</p>
-      </article>
-
-      <article class="case-block">
-        <span class="case-n">02</span>
-        <h3>Contexto de la colaboración</h3>
-        <p>Acompañé a Armando con cámara durante su preparación para competencia. El encargo era documentar el proceso dentro del gimnasio (entrenamiento, físico y actitud) con fotografía y video de calidad que pudiera usar en su imagen como atleta y en sus redes.</p>
-        <p><span class="pending">Pendiente: competencia que preparaba y fechas de las sesiones</span></p>
-      </article>
-
-      <article class="case-block">
-        <span class="case-n">03</span>
-        <h3>Mi rol y responsabilidades</h3>
-        <p>Mi trabajo fue <b>exclusivamente la producción visual</b>. No fui su coach, entrenador ni representante.</p>
-        <ul class="checks">
-          <li>Cobertura de sesiones de entrenamiento en gimnasio</li>
-          <li>Fotografía de su proceso y condición física</li>
-          <li>Grabación de video de entrenamiento en formato vertical</li>
-          <li>Edición y corrección de color de la selección final</li>
-          <li>Registro de su evolución durante la preparación</li>
-          <li>Entrega de material visual para su marca de atleta</li>
-        </ul>
-      </article>
-
-      <article class="case-block">
-        <span class="case-n">04</span>
-        <h3>Servicios</h3>
-        <div class="tools">
-          <span>Fotografía deportiva</span><span>Video de entrenamiento</span><span>Contenido vertical para redes</span><span>Edición y color</span><span>Documentación del proceso</span>
-        </div>
-        <h3 class="mt">Objetivo</h3>
-        <p>Crear un archivo visual consistente de su preparación que comunicara disciplina y evolución, y que sirviera como contenido para su marca personal.</p>
-      </article>
-    </div>
-
-    <div class="case-gallery" id="armandoGallery">
-      <figure class="case-video">
-        <video src="assets/video/armando-kong.mp4" poster="assets/video/armando-kong.jpg" controls preload="none" playsinline></video>
-        <figcaption>Video de entrenamiento · formato vertical</figcaption>
-      </figure>
-    </div>
-
-    <div class="case-body two">
-      <article class="case-block">
-        <span class="case-n">05</span>
-        <h3>Resultados</h3>
-        <ul class="checks">
-          <li>Sesión fotográfica de entrenamiento con selección editada</li>
-          <li>Video vertical de entrenamiento listo para redes</li>
-          <li>Banco de imágenes para su imagen de atleta y su marca</li>
-        </ul>
-        <p><span class="pending">Pendiente: dónde se publicó el material (enlaces a posts o reels)</span></p>
-      </article>
-      <article class="case-block">
-        <span class="case-n">06</span>
-        <h3>Créditos</h3>
-        <dl class="credits">
-          <div><dt>Atleta</dt><dd><a href="https://www.instagram.com/armandofelix.ifbbpro/" target="_blank" rel="noopener">Armando Félix · @armandofelix.ifbbpro ↗</a></dd></div>
-          <div><dt>Fotografía y video</dt><dd>Francisco Rodríguez Quiñónez</dd></div>
-          <div><dt>Edición y color</dt><dd>Francisco Rodríguez Quiñónez</dd></div>
-        </dl>
-      </article>
-    </div>
-  </section>
-
-  <!-- PROYECTOS -->
-  <section id="proyectos" class="section">
-    <div class="section-head">
-      <p class="kicker">03 — Proyectos</p>
-      <h2>Branding, campañas y diseño</h2>
-    </div>
-    <div class="filters" id="filters">
-      <button data-f="all" class="on">Todo</button>
-      <button data-f="branding">Branding</button>
-      <button data-f="fitness">Fitness y deporte</button>
-      <button data-f="agro">Agro</button>
-      <button data-f="foto">Fotografía</button>
-    </div>
-    <div class="grid" id="grid"></div>
-  </section>
-
-  <!-- SOBRE MÍ -->
-  <section id="sobre-mi" class="section about">
-    <div class="about-photo"><img src="assets/foto.jpg" alt="Francisco Rodríguez Quiñónez" loading="lazy"></div>
-    <div>
-      <p class="kicker">04 — Sobre mí</p>
-      <h2>Diseño que se ve bien y vende</h2>
-      <p>Soy Licenciado en Diseño Gráfico por el ITSON. Dirigí el área creativa de la agencia Mercrop, coordinando campañas, producción audiovisual, diseño e impresión con un equipo de 4 personas. Como freelance he creado identidades, fotografía y contenido para gimnasios, restaurantes, constructoras y marcas del sector agroindustrial, y edito contenido corto para creadores de alto alcance.</p>
-      <div class="timeline">
-        <div><span>2025 — hoy</span><b>Editor de video para creadores de contenido</b><em>Freelance · YoSoyRick, MirreyTV, Josativi</em></div>
-        <div><span>2023 — 2026</span><b>Encargado del Área Creativa</b><em>Mercrop (agencia)</em></div>
-        <div><span>2022 — hoy</span><b>Diseñador gráfico y creador de contenido</b><em>Freelance</em></div>
-        <div><span>2019 — 2023</span><b>Licenciatura en Diseño Gráfico</b><em>Instituto Tecnológico de Sonora</em></div>
+    </article>
+    <article class="feat">
+      <a class="feat-img" href="proyectos/maex.html" tabindex="-1" aria-hidden="true"><img src="assets/img/maex/02.jpg" alt="" loading="lazy" decoding="async"></a>
+      <div class="feat-txt">
+        <span class="num">04</span>
+        <p class="eyebrow">Diseño gráfico y branding</p>
+        <h3><a href="proyectos/maex.html">MAEX Construcciones — identidad y manual de marca</a></h3>
+        <p>Identidad para una constructora: un símbolo que une casco y estructura, un sistema de color fácil de aplicar en obra y un manual para usarlo bien.</p>
+        <dl><div><dt>Cliente</dt><dd>MAEX Construcciones · constructora</dd></div><div><dt>Mi rol</dt><dd>Diseñador de identidad (freelance)</dd></div></dl>
+        <a class="more" href="proyectos/maex.html">Ver caso de estudio →</a>
       </div>
-      <div class="tools">
-        <span>Premiere Pro</span><span>Photoshop</span><span>Illustrator</span><span>After Effects</span><span>InDesign</span><span>Lightroom</span><span>Figma</span><span>Blender</span><span>IA generativa</span>
+    </article>
+    <article class="feat">
+      <a class="feat-img" href="proyectos/prof-antoine.html" tabindex="-1" aria-hidden="true"><img src="assets/img/prof-antoine/02.jpg" alt="" loading="lazy" decoding="async"></a>
+      <div class="feat-txt">
+        <span class="num">05</span>
+        <p class="eyebrow">Diseño gráfico y branding · Contenido para redes · Publicidad y comunicación visual</p>
+        <h3><a href="proyectos/prof-antoine.html">Prof Antoine — marca personal y campaña de cursos</a></h3>
+        <p>Marca personal para un maestro de francés: identidad cercana, piezas de comunidad y publicidad clara para llenar sus cursos.</p>
+        <dl><div><dt>Cliente</dt><dd>Prof Antoine de Obson · maestro de francés en Ciudad Obregón</dd></div><div><dt>Mi rol</dt><dd>Branding, fotografía y contenido</dd></div></dl>
+        <a class="more" href="proyectos/prof-antoine.html">Ver caso de estudio →</a>
       </div>
-      <p class="gear">Equipo propio: Sony ZV-E10, gimbal, micrófonos inalámbricos e iluminación.</p>
+    </article>
+    <article class="feat">
+      <a class="feat-img" href="proyectos/paradox.html" tabindex="-1" aria-hidden="true"><img src="assets/img/paradox/07.jpg" alt="" loading="lazy" decoding="async"></a>
+      <div class="feat-txt">
+        <span class="num">06</span>
+        <p class="eyebrow">Edición de video · Producción audiovisual</p>
+        <h3><a href="proyectos/paradox.html">The Paradox — «Do Me Like That»</a></h3>
+        <p>Videoclip nocturno entre una banda en vivo y un skatepark: montaje al ritmo de la canción, sincronía del playback y color unificado.</p>
+        <dl><div><dt>Cliente</dt><dd>The Paradox · banda</dd></div><div><dt>Mi rol</dt><dd>Edición y postproducción</dd></div></dl>
+        <a class="more" href="proyectos/paradox.html">Ver caso de estudio →</a>
+      </div>
+    </article>
     </div>
   </section>
 
-  <!-- CONTACTO -->
-  <section id="contacto" class="contact">
-    <p class="kicker">05 — Contacto</p>
-    <h2>¿Trabajamos juntos?</h2>
-    <p>Disponible para empleo de tiempo completo, remoto o proyectos freelance.</p>
-    <div class="contact-links">
-      <a class="btn" href="mailto:rodriguezpako1@gmail.com">rodriguezpako1@gmail.com</a>
-      <a class="btn btn-ghost" href="https://wa.me/526441415300" target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn btn-ghost" href="assets/CV-Francisco-Rodriguez-Quinonez.pdf" target="_blank">Descargar CV</a>
+  <section id="video" class="wrap sec" aria-labelledby="h-video">
+    <div class="sec-head"><p class="eyebrow">Video</p><h2 id="h-video">Edición y producción vertical</h2>
+      <p>Clips para creadores, reels de marca y video de entrenamiento. El videoclip horizontal está en el caso <a href="proyectos/paradox.html">The Paradox</a>.</p></div>
+    <div class="vids"><figure class="m-vid v"><video src="assets/video/rick-3coronas.mp4" poster="assets/video/rick-3coronas.jpg" controls preload="none" playsinline aria-label="YoSoyRick — clip vertical"></video><figcaption><a href="proyectos/yosoyrick.html">YoSoyRick — clip vertical →</a></figcaption></figure><figure class="m-vid v"><video src="assets/video/goal-todo.mp4" poster="assets/video/goal-todo.jpg" controls preload="none" playsinline aria-label="GOAL GYM — reel"></video><figcaption><a href="proyectos/goal-gym.html">GOAL GYM — reel →</a></figcaption></figure><figure class="m-vid v"><video src="assets/video/armando-kong.mp4" poster="assets/video/armando-kong.jpg" controls preload="none" playsinline aria-label="Armando Félix — entrenamiento"></video><figcaption><a href="proyectos/armando.html">Armando Félix — entrenamiento →</a></figcaption></figure><figure class="m-vid v"><video src="assets/video/queso-reel.mp4" poster="assets/video/queso-reel.jpg" controls preload="none" playsinline aria-label="Queso y Fuego — reel"></video><figcaption><a href="proyectos/queso-y-fuego.html">Queso y Fuego — reel →</a></figcaption></figure></div>
+  </section>
+
+  <section id="indice" class="wrap sec" aria-labelledby="h-indice">
+    <div class="sec-head"><p class="eyebrow">Índice</p><h2 id="h-indice">Todos los proyectos</h2><p>Cada proyecto tiene su página con contexto, mi participación, proceso y resultado.</p></div>
+    <div class="filters" role="group" aria-label="Filtrar por categoría"><button type="button" data-f="all" aria-pressed="true">Todo <span>27</span></button><button type="button" data-f="branding" aria-pressed="false">Diseño gráfico y branding <span>17</span></button><button type="button" data-f="audiovisual" aria-pressed="false">Producción audiovisual <span>3</span></button><button type="button" data-f="foto" aria-pressed="false">Fotografía <span>6</span></button><button type="button" data-f="edicion" aria-pressed="false">Edición de video <span>2</span></button><button type="button" data-f="redes" aria-pressed="false">Contenido para redes <span>8</span></button><button type="button" data-f="youtube" aria-pressed="false">YouTube y miniaturas <span>1</span></button><button type="button" data-f="publicidad" aria-pressed="false">Publicidad y comunicación visual <span>9</span></button></div>
+    <ul class="rows" id="rows">
+      <li data-cats="edicion redes"><a href="proyectos/yosoyrick.html">
+        <img src="assets/img/yosoyrick/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Clips verticales para YoSoyRick</span>
+        <span class="r-client">YoSoyRick</span>
+        <span class="r-cat">Edición de video</span>
+        <span class="r-year">2025 — 2026</span>
+      </a></li>
+      <li data-cats="foto audiovisual"><a href="proyectos/armando.html">
+        <img src="assets/img/armando/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Armando Félix — IFBB Pro</span>
+        <span class="r-client">Armando Félix «The Kong»</span>
+        <span class="r-cat">Fotografía</span>
+        <span class="r-year">2026</span>
+      </a></li>
+      <li data-cats="redes audiovisual foto"><a href="proyectos/goal-gym.html">
+        <img src="assets/img/goal-gym/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">GOAL GYM — contenido, fotografía y video</span>
+        <span class="r-client">GOAL GYM</span>
+        <span class="r-cat">Contenido para redes</span>
+        <span class="r-year">2025 — 2026</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/maex.html">
+        <img src="assets/img/maex/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">MAEX Construcciones — identidad y manual de marca</span>
+        <span class="r-client">MAEX Construcciones</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2023</span>
+      </a></li>
+      <li data-cats="branding redes publicidad"><a href="proyectos/prof-antoine.html">
+        <img src="assets/img/prof-antoine/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Prof Antoine — marca personal y campaña de cursos</span>
+        <span class="r-client">Prof Antoine de Obson</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2023 — 2024</span>
+      </a></li>
+      <li data-cats="edicion audiovisual"><a href="proyectos/paradox.html">
+        <img src="assets/img/paradox/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">The Paradox — «Do Me Like That»</span>
+        <span class="r-client">The Paradox</span>
+        <span class="r-cat">Edición de video</span>
+        <span class="r-year">2026</span>
+      </a></li>
+      <li data-cats="youtube publicidad"><a href="proyectos/miniaturas.html">
+        <img src="assets/img/miniaturas/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Miniaturas para YouTube y sistema de diseño</span>
+        <span class="r-client">Proyecto de titulación (ITSON) y encargos</span>
+        <span class="r-cat">YouTube y miniaturas</span>
+        <span class="r-year"></span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/pitayos-quantum.html">
+        <img src="assets/img/pitayos-quantum/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Los Pitayos y Quantum — dos identidades</span>
+        <span class="r-client">Los Pitayos</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2024</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/kiki-maria.html">
+        <img src="assets/img/kiki-maria/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Kiki &amp; María — moda española infantil</span>
+        <span class="r-client">Kiki &amp; María</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2023</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/cobrita.html">
+        <img src="assets/img/cobrita/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Danitza «Cobrita» Martínez — marca personal</span>
+        <span class="r-client">Danitza «Cobrita» Martínez</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2024</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/matchpoint.html">
+        <img src="assets/img/matchpoint/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Matchpoint — Sonora Tennis Academy</span>
+        <span class="r-client">Matchpoint</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2024</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/treisek.html">
+        <img src="assets/img/treisek/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">TREISEK — marca propia de ropa</span>
+        <span class="r-client">Proyecto propio</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2024 — 2026</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/destilados.html">
+        <img src="assets/img/destilados/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Etiquetas para destilados mexicanos</span>
+        <span class="r-client">Bacanora Edgardo N</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2024 — 2025</span>
+      </a></li>
+      <li data-cats="branding foto"><a href="proyectos/alma-de-macha.html">
+        <img src="assets/img/alma-de-macha/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Alma de Macha — etiqueta y fotografía de producto</span>
+        <span class="r-client">Alma de Macha</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2026</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/kokoim.html">
+        <img src="assets/img/kokoim/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Kokoim — chiltepín seco sonorense</span>
+        <span class="r-client">Kokoim</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2024</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/serviagri.html">
+        <img src="assets/img/serviagri/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Serviagri HL — logotipo y manual</span>
+        <span class="r-client">Serviagri HL</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2023</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/jr.html">
+        <img src="assets/img/jr/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">JR Construcciones — logotipo y tarjetas</span>
+        <span class="r-client">JR Construcciones</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2022</span>
+      </a></li>
+      <li data-cats="branding"><a href="proyectos/desierto-rentals.html">
+        <img src="assets/img/desierto-rentals/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Desierto Rentals — logotipo</span>
+        <span class="r-client">Desierto Rentals</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2024</span>
+      </a></li>
+      <li data-cats="redes publicidad"><a href="proyectos/dannys-team.html">
+        <img src="assets/img/dannys-team/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Danny&#x27;s Team — campañas de entrenamiento</span>
+        <span class="r-client">Danny&#x27;s Team</span>
+        <span class="r-cat">Contenido para redes</span>
+        <span class="r-year">2023</span>
+      </a></li>
+      <li data-cats="redes publicidad"><a href="proyectos/willis.html">
+        <img src="assets/img/willis/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Willis — campaña de coach fitness</span>
+        <span class="r-client">Willis</span>
+        <span class="r-cat">Contenido para redes</span>
+        <span class="r-year">2024 — 2025</span>
+      </a></li>
+      <li data-cats="foto redes"><a href="proyectos/lucia.html">
+        <img src="assets/img/lucia/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Lucía Geraldine — fotografía y reels de entrenamiento</span>
+        <span class="r-client">Lucía Geraldine</span>
+        <span class="r-cat">Fotografía</span>
+        <span class="r-year"></span>
+      </a></li>
+      <li data-cats="branding redes foto"><a href="proyectos/queso-y-fuego.html">
+        <img src="assets/img/queso-y-fuego/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Queso y Fuego — pizzería</span>
+        <span class="r-client">Queso y Fuego</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2025</span>
+      </a></li>
+      <li data-cats="redes publicidad"><a href="proyectos/barra-verde.html">
+        <img src="assets/img/barra-verde/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Barra Verde — contenido para restaurante</span>
+        <span class="r-client">Barra Verde</span>
+        <span class="r-cat">Contenido para redes</span>
+        <span class="r-year">2023</span>
+      </a></li>
+      <li data-cats="foto publicidad"><a href="proyectos/sierra.html">
+        <img src="assets/img/sierra/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Misión Sierra Tarahumara — fotografía y campaña</span>
+        <span class="r-client">Misión Sierra Tarahumara</span>
+        <span class="r-cat">Fotografía</span>
+        <span class="r-year">2025</span>
+      </a></li>
+      <li data-cats="publicidad branding"><a href="proyectos/agropoint.html">
+        <img src="assets/img/agropoint/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Agropoint — agroinsumos y ganadería</span>
+        <span class="r-client">Agropoint</span>
+        <span class="r-cat">Publicidad y comunicación visual</span>
+        <span class="r-year">2024 — 2025</span>
+      </a></li>
+      <li data-cats="branding publicidad"><a href="proyectos/agreenertech.html">
+        <img src="assets/img/agreenertech/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">AgreenerTech — marca y línea de productos</span>
+        <span class="r-client">AgreenerTech</span>
+        <span class="r-cat">Diseño gráfico y branding</span>
+        <span class="r-year">2025</span>
+      </a></li>
+      <li data-cats="publicidad branding"><a href="proyectos/agro-lineas.html">
+        <img src="assets/img/agro-lineas/cover.jpg" alt="" width="72" height="90" loading="lazy" decoding="async">
+        <span class="r-title">Agroinsumos — marcas, etiquetas y publicidad</span>
+        <span class="r-client">Varios clientes del sector agrícola</span>
+        <span class="r-cat">Publicidad y comunicación visual</span>
+        <span class="r-year">2023 — 2025</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section id="servicios" class="wrap sec" aria-labelledby="h-serv">
+    <div class="sec-head"><p class="eyebrow">Servicios</p><h2 id="h-serv">En qué puedo ayudarte</h2></div>
+    <ol class="services"><li><span class="num">01</span><div><h3>Identidad visual y branding</h3><p>Logotipo, sistema de color y tipografía, manual de marca, papelería, etiquetas y aplicaciones.</p>
+        <p class="ex">Ejemplos: <a href="proyectos/maex.html">MAEX Construcciones</a>, <a href="proyectos/prof-antoine.html">Prof Antoine</a>, <a href="proyectos/agreenertech.html">AgreenerTech</a></p></div></li><li><span class="num">02</span><div><h3>Edición de video para creadores</h3><p>Clips verticales a partir de directos y videos largos: selección del momento, ritmo, subtítulos y gráficos.</p>
+        <p class="ex">Ejemplos: <a href="proyectos/yosoyrick.html">Clips verticales para YoSoyRick</a>, <a href="proyectos/paradox.html">The Paradox</a></p></div></li><li><span class="num">03</span><div><h3>Fotografía deportiva y comercial</h3><p>Sesiones de entrenamiento, fotografía de producto y gastronómica, y fotografía documental.</p>
+        <p class="ex">Ejemplos: <a href="proyectos/armando.html">Armando Félix</a>, <a href="proyectos/goal-gym.html">GOAL GYM</a>, <a href="proyectos/alma-de-macha.html">Alma de Macha</a></p></div></li><li><span class="num">04</span><div><h3>Producción audiovisual</h3><p>Grabación y edición de reels, videos promocionales y videoclips, con música y mezcla para redes.</p>
+        <p class="ex">Ejemplos: <a href="proyectos/goal-gym.html">GOAL GYM</a>, <a href="proyectos/paradox.html">The Paradox</a>, <a href="proyectos/queso-y-fuego.html">Queso y Fuego</a></p></div></li><li><span class="num">05</span><div><h3>Contenido y publicidad para redes</h3><p>Posts, carruseles, promociones y campañas con una línea visual constante.</p>
+        <p class="ex">Ejemplos: <a href="proyectos/dannys-team.html">Danny&#x27;s Team</a>, <a href="proyectos/willis.html">Willis</a>, <a href="proyectos/agropoint.html">Agropoint</a></p></div></li><li><span class="num">06</span><div><h3>Miniaturas para YouTube</h3><p>Miniaturas con una sola idea, texto mínimo y contraste pensado para celular. Es el tema de mi tesis.</p>
+        <p class="ex">Ejemplos: <a href="proyectos/miniaturas.html">Miniaturas para YouTube y sistema de diseño</a></p></div></li></ol>
+  </section>
+
+  <section id="sobre-mi" class="wrap sec about" aria-labelledby="h-about">
+    <div class="about-photo"><img src="assets/foto.jpg" alt="Retrato de Francisco Rodríguez Quiñónez" loading="lazy" decoding="async"></div>
+    <div class="about-txt">
+      <p class="eyebrow">Sobre mí</p>
+      <h2 id="h-about">Diseño, cámara y edición</h2>
+      <p>Soy licenciado en Diseño Gráfico por el Instituto Tecnológico de Sonora. De 2023 a 2026 fui encargado del área creativa de la agencia Mercrop: coordinaba un equipo de cuatro personas y llevaba campañas, producción audiovisual, diseño e impresión, cotizaciones y entregas.</p>
+      <p>Como freelance trabajo desde 2022 con gimnasios, restaurantes, constructoras y marcas del campo, y desde 2025 edito clips verticales para creadores de contenido. Busco que cada pieza tenga una sola idea clara y se entienda en segundos en un celular.</p>
+      <div class="thesis">
+        <p class="eyebrow">Tesis</p>
+        <p><b>«Propuesta de un sistema de diseño para la creación de miniaturas optimizadas en YouTube».</b> Memoria de proyecto con metodología de Design Thinking: análisis de miniaturas, lineamientos de color, tipografía y composición, y plantillas aplicables. <a href="proyectos/miniaturas.html">Ver el proyecto →</a></p>
+      </div>
+      <ol class="timeline">
+        <li><span>2025 — hoy</span><b>Editor de video para creadores de contenido</b><em>Freelance · YoSoyRick, MirreyTV, Josativi</em></li>
+        <li><span>2023 — 2026</span><b>Encargado del área creativa</b><em>Mercrop (agencia)</em></li>
+        <li><span>2022 — hoy</span><b>Diseñador gráfico, fotógrafo y creador de contenido</b><em>Freelance</em></li>
+        <li><span>2019 — 2023</span><b>Licenciatura en Diseño Gráfico</b><em>Instituto Tecnológico de Sonora (ITSON)</em></li>
+      </ol>
+      <h3 class="sub">Herramientas</h3>
+      <dl class="tools"><div><dt>Avanzado</dt><dd><span>Premiere Pro</span> <span>Photoshop</span> <span>Illustrator</span></dd></div><div><dt>Intermedio</dt><dd><span>After Effects</span></dd></div><div><dt>En uso en proyectos</dt><dd><span>Lightroom</span> <span>InDesign</span> <span>Figma</span> <span>Blender</span> <span>OBS</span> <span>YouTube Studio</span> <span>IA generativa</span></dd></div></dl>
+      <p class="small">Equipo propio: Sony ZV-E10, gimbal, micrófonos inalámbricos e iluminación. Inglés B1.</p>
     </div>
+  </section>
+
+  <section id="contacto" class="wrap contact" aria-labelledby="h-contact">
+    <p class="eyebrow">Contacto</p>
+    <h2 id="h-contact">¿Tienes un proyecto o una vacante?</h2>
+    <p>Disponible para empleo de tiempo completo (Ciudad Obregón o remoto) y proyectos freelance.</p>
+    <div class="cta"><a class="btn" href="https://wa.me/526441415300" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="assets/CV-Francisco-Rodriguez-Quinonez.pdf">Descargar CV</a></div>
   </section>
 </main>
-
-<footer>© 2026 Francisco Rodríguez Quiñónez · Ciudad Obregón, Sonora</footer>
-
-<!-- VISOR DE PROYECTO -->
-<div class="modal" id="modal" aria-hidden="true">
-  <div class="modal-box">
-    <button class="close" id="closeModal" aria-label="Cerrar">✕</button>
-    <div class="modal-head">
-      <p class="kicker" id="mClient"></p>
-      <h3 id="mTitle"></h3>
-      <p id="mText"></p>
-      <div class="tags" id="mTags"></div>
-    </div>
-    <div class="gallery" id="mGallery"></div>
-  </div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Francisco Rodríguez Quiñónez", "jobTitle": "Diseñador gráfico y editor audiovisual", "url": "https://pakood.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Ciudad Obregón", "addressRegion": "Sonora", "addressCountry": "MX"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Instituto Tecnológico de Sonora"}, "knowsAbout": ["Diseño gráfico", "Branding", "Edición de video", "Fotografía", "Producción audiovisual", "Miniaturas de YouTube"]}</script>
+<footer class="foot">
+  <div>Francisco Rodríguez Quiñónez · Diseñador gráfico y editor audiovisual · Ciudad Obregón, Sonora, México</div>
+  <div><a href="https://wa.me/526441415300" target="_blank" rel="noopener">WhatsApp</a> · <a href="assets/CV-Francisco-Rodriguez-Quinonez.pdf">CV (PDF)</a></div>
+</footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imágenes" hidden>
+  <img id="lbImg" alt="">
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Cerrar">✕</button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Anterior">‹</button>
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Siguiente">›</button>
 </div>
-<div class="lightbox" id="lightbox"><img id="lbImg" alt=""><button class="lb-prev" id="lbPrev">‹</button><button class="lb-next" id="lbNext">›</button></div>
-
-<script src="data/projects.js"></script>
-<script src="data/armando.js"></script>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=3" defer></script>
 </body>
 </html>
