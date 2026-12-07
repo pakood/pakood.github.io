@@ -332,74 +332,6 @@ window.PROJECTS = [
   ]
  },
  {
-  "slug": "dona-elena",
-  "cat": "branding",
-  "title": "Chorizo Doña Elena",
-  "client": "Producto artesanal",
-  "text": "Logotipo, etiqueta y empaque para chorizo casero.",
-  "tags": [
-   "Logotipo",
-   "Etiqueta",
-   "Empaque"
-  ],
-  "items": [
-   {
-    "src": "assets/img/dona-elena/01.jpg",
-    "thumb": "assets/img/dona-elena/01_t.jpg",
-    "w": 1800,
-    "h": 1507
-   },
-   {
-    "src": "assets/img/dona-elena/02.jpg",
-    "thumb": "assets/img/dona-elena/02_t.jpg",
-    "w": 1800,
-    "h": 1800
-   },
-   {
-    "src": "assets/img/dona-elena/03.jpg",
-    "thumb": "assets/img/dona-elena/03_t.jpg",
-    "w": 1800,
-    "h": 1800
-   },
-   {
-    "src": "assets/img/dona-elena/04.jpg",
-    "thumb": "assets/img/dona-elena/04_t.jpg",
-    "w": 1182,
-    "h": 591
-   },
-   {
-    "src": "assets/img/dona-elena/05.jpg",
-    "thumb": "assets/img/dona-elena/05_t.jpg",
-    "w": 1181,
-    "h": 591
-   },
-   {
-    "src": "assets/img/dona-elena/06.jpg",
-    "thumb": "assets/img/dona-elena/06_t.jpg",
-    "w": 1532,
-    "h": 1080
-   },
-   {
-    "src": "assets/img/dona-elena/07.jpg",
-    "thumb": "assets/img/dona-elena/07_t.jpg",
-    "w": 1532,
-    "h": 1080
-   },
-   {
-    "src": "assets/img/dona-elena/08.jpg",
-    "thumb": "assets/img/dona-elena/08_t.jpg",
-    "w": 1350,
-    "h": 1800
-   },
-   {
-    "src": "assets/img/dona-elena/09.jpg",
-    "thumb": "assets/img/dona-elena/09_t.jpg",
-    "w": 1800,
-    "h": 1800
-   }
-  ]
- },
- {
   "slug": "pitayos-quantum",
   "cat": "branding",
   "title": "Los Pitayos y Quantum",
@@ -1870,6 +1802,141 @@ window.PROJECTS = [
     "h": 1800
    }
   ]
+ },
+ {
+  "slug": "goal-gym-foto",
+  "cat": "foto",
+  "title": "GOAL GYM — Fotografía de entrenamiento",
+  "client": "Gimnasio · Ciudad Obregón",
+  "text": "Sesión de fotografía de entrenamiento en las instalaciones de GOAL GYM: fuerza, cardio y retrato de atleta, con edición y color.",
+  "tags": [
+   "Fotografía deportiva",
+   "Edición"
+  ],
+  "items": [
+   {
+    "src": "assets/img/goal-gym-foto/01.jpg",
+    "thumb": "assets/img/goal-gym-foto/01_t.jpg",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/goal-gym-foto/02.jpg",
+    "thumb": "assets/img/goal-gym-foto/02_t.jpg",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/goal-gym-foto/03.jpg",
+    "thumb": "assets/img/goal-gym-foto/03_t.jpg",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/goal-gym-foto/04.jpg",
+    "thumb": "assets/img/goal-gym-foto/04_t.jpg",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/goal-gym-foto/05.jpg",
+    "thumb": "assets/img/goal-gym-foto/05_t.jpg",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/goal-gym-foto/06.jpg",
+    "thumb": "assets/img/goal-gym-foto/06_t.jpg",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/goal-gym-foto/07.jpg",
+    "thumb": "assets/img/goal-gym-foto/07_t.jpg",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/goal-gym-foto/08.jpg",
+    "thumb": "assets/img/goal-gym-foto/08_t.jpg",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/goal-gym-foto/09.jpg",
+    "thumb": "assets/img/goal-gym-foto/09_t.jpg",
+    "w": 1012,
+    "h": 1800
+   }
+  ]
+ },
+ {
+  "slug": "lucia",
+  "cat": "fitness",
+  "title": "Lucía Geraldine",
+  "client": "Contenido fitness · Foto y reels",
+  "text": "Fotografía de entrenamiento y reels verticales de técnica de ejercicios para su contenido en redes.",
+  "tags": [
+   "Fotografía",
+   "Reels",
+   "Redes sociales"
+  ],
+  "items": [
+   {
+    "src": "assets/img/lucia/01.jpg",
+    "thumb": "assets/img/lucia/01_t.jpg",
+    "w": 1013,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/lucia/02.jpg",
+    "thumb": "assets/img/lucia/02_t.jpg",
+    "w": 1013,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/lucia/03.jpg",
+    "thumb": "assets/img/lucia/03_t.jpg",
+    "w": 1013,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/lucia/04.jpg",
+    "thumb": "assets/img/lucia/04_t.jpg",
+    "w": 1013,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/lucia/05.jpg",
+    "thumb": "assets/img/lucia/05_t.jpg",
+    "w": 1013,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/lucia/06.jpg",
+    "thumb": "assets/img/lucia/06_t.jpg",
+    "w": 1013,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/lucia/07.jpg",
+    "thumb": "assets/img/lucia/07_t.jpg",
+    "w": 1200,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/lucia/08.jpg",
+    "thumb": "assets/img/lucia/08_t.jpg",
+    "w": 1200,
+    "h": 1800
+   },
+   {
+    "src": "assets/img/lucia/09.jpg",
+    "thumb": "assets/img/lucia/09_t.jpg",
+    "w": 1200,
+    "h": 1800
+   }
+  ]
  }
 ];
 window.VIDEOS = [
@@ -1906,6 +1973,13 @@ window.VIDEOS = [
   "title": "Agropoint — video",
   "src": "assets/video/agropoint.mp4",
   "poster": "assets/video/agropoint.jpg",
+  "vertical": true
+ },
+ {
+  "slug": "lucia-tecnica",
+  "title": "Lucía Geraldine — Reel de técnica",
+  "src": "assets/video/lucia-tecnica.mp4",
+  "poster": "assets/video/lucia-tecnica.jpg",
   "vertical": true
  }
 ];

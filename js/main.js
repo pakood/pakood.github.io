@@ -22,6 +22,14 @@ const grid = $("#grid");
 const projects = window.PROJECTS || [];
 function renderGrid(filter = "all") {
   grid.innerHTML = "";
+  if (filter === "all" || filter === "fitness" || filter === "foto") {
+    const c = document.createElement("a");
+    c.className = "card case-link reveal"; c.href = "#armando";
+    c.innerHTML = `<img src="assets/img/armando/02_t.jpg" alt="Armando Félix — IFBB Pro" loading="lazy">
+      <span class="count">Caso de estudio</span>
+      <div class="info"><span>Fotografía y video · Preparación de competencia</span><h3>Armando Félix — IFBB Pro</h3></div>`;
+    grid.appendChild(c);
+  }
   projects.filter(p => filter === "all" || p.cat === filter).forEach(p => {
     const c = document.createElement("article");
     c.className = "card reveal";
@@ -68,6 +76,21 @@ document.addEventListener("keydown", e => {
     if (e.key === "Escape") lb.classList.remove("open");
   } else if (e.key === "Escape") closeModal();
 });
+
+// ---------- Caso de estudio: Armando Félix ----------
+const aItems = window.ARMANDO || [];
+const aGal = $("#armandoGallery");
+if (aGal) {
+  aItems.forEach((it, i) => {
+    const img = document.createElement("img");
+    img.src = it.thumb; img.loading = "lazy"; img.className = "reveal";
+    img.alt = `Armando Félix — fotografía ${i + 1}`;
+    img.addEventListener("click", () => { current = { items: aItems }; showLb(i); });
+    aGal.appendChild(img);
+  });
+  $("#armando .case-hero-img img").style.cursor = "zoom-in";
+  $("#armando .case-hero-img img").addEventListener("click", () => { current = { items: aItems }; showLb(0); });
+}
 
 // ---------- Animación al hacer scroll ----------
 const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }), { threshold: .12 });
