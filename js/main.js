@@ -259,8 +259,8 @@
 
   // ---------- Visor de imágenes ----------
   const lb = $("#lightbox"), lbImg = $("#lbImg"), lbCount = $("#lbCount");
-  const links = $$("a[data-lb]");
-  let idx = 0, lastFocus = null;
+  const all = $$("a[data-lb]");
+  let links = all, idx = 0, lastFocus = null;
   const show = i => {
     idx = (i + links.length) % links.length;
     lbImg.src = links[idx].href;
@@ -269,7 +269,13 @@
   };
   const open = i => { lastFocus = document.activeElement; show(i); lb.hidden = false; document.body.style.overflow = "hidden"; $("#lbClose").focus(); };
   const close = () => { lb.hidden = true; document.body.style.overflow = ""; lbImg.removeAttribute("src"); lastFocus?.focus(); };
-  links.forEach((a, i) => a.addEventListener("click", e => { e.preventDefault(); open(i); }));
+  // Cada grupo (data-lb="manual", etc.) se recorre por separado
+  all.forEach(a => a.addEventListener("click", e => {
+    e.preventDefault();
+    const g = a.dataset.lb || "";
+    links = all.filter(x => (x.dataset.lb || "") === g);
+    open(links.indexOf(a));
+  }));
   if (lb) {
     $("#lbClose").addEventListener("click", close);
     $("#lbPrev").addEventListener("click", e => { e.stopPropagation(); show(idx - 1); });
