@@ -62,5 +62,8 @@
   if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }), { rootMargin: "0px 0px -8% 0px" });
     $$(".feat, .c-gal figure").forEach(el => { el.classList.add("fade"); io.observe(el); });
+    $$(".rv").forEach(el => io.observe(el));
+  } else {
+    $$(".rv").forEach(el => el.classList.add("in"));
   }
 })();
