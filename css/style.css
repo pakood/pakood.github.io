@@ -487,9 +487,6 @@ html.leaving .curtain-mark { animation: none; opacity: 1; }
 .cred dt { color: var(--muted); font-size: .62rem; margin-bottom: .25rem; }
 .cred dd { font-size: .92rem; }
 .res-links { display: grid; gap: .5rem; }
-.pending { display: none; margin-top: 1.4rem; padding: 1rem 1.2rem; border: 1px dashed #b8860b; color: #e9c46a; font-size: .88rem; border-radius: 4px; }
-.pending ul { margin-top: .4rem; list-style: disc; padding-left: 1.2rem; }
-body.revision .pending { display: block; }
 .c-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1rem; margin-top: clamp(4.5rem, 12vh, 8rem); padding-block: 2rem; border-block: 1px solid var(--line); }
 .c-cta p { margin-right: auto; font-family: var(--display); font-weight: 800; font-stretch: 72%; text-transform: uppercase; font-size: clamp(1.6rem, 3vw, 2.6rem); line-height: 1; }
 /* Documento secundario del caso (manual): se abre en el visor */
@@ -602,8 +599,6 @@ body.revision .pending { display: block; }
 .ed-src summary::-webkit-details-marker { display: none; }
 .ed-src ul { margin-top: 1rem; display: grid; gap: .5rem; }
 .ed-src a { text-decoration: underline; text-decoration-color: #444; text-underline-offset: 3px; }
-.ed-credits .pending { text-align: left; max-width: 40rem; margin-inline: auto; }
-
 /* VISOR */
 .lightbox { position: fixed; inset: 0; z-index: 280; background: rgba(5, 5, 6, .97); display: flex; align-items: center; justify-content: center; }
 .lightbox[hidden] { display: none; }
@@ -706,7 +701,7 @@ body.revision .pending { display: block; }
   .ed-hero-ph { grid-column: 1; height: 78svh; }
   .ed-hero-txt { grid-column: 1; grid-row: 2; padding-top: 0; margin-top: -4.2rem; }
   .ed-hero .back { position: static; order: 5; margin-top: 2rem; }
-  .ed-hero h1 { font-size: clamp(2.8rem, 16vw, 7rem); }
+  .ed-hero h1 { font-size: clamp(2.4rem, 11.5vw, 7rem); }
   .ed-over-grid, .ed-athlete, .ed-row { grid-template-columns: 1fr; }
   .ed-statement, .ed-spec, .ed-athlete > *, .ed-row > * { grid-column: 1 / -1 !important; }
   .ed-spec { margin-top: 2rem; }

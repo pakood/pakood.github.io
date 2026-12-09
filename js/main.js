@@ -7,8 +7,6 @@
   const fine = matchMedia("(pointer: fine)").matches;
   const mobile = () => innerWidth <= 900;
 
-  if (new URLSearchParams(location.search).has("revision")) document.body.classList.add("revision");
-
   // ---------- Transición entre páginas (cortina) ----------
   addEventListener("pageshow", e => { if (e.persisted) root.classList.remove("leaving"); });
   document.addEventListener("click", e => {
